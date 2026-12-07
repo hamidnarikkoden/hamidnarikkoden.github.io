@@ -151,4 +151,683 @@
     main {
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 1
+      padding: 0 1.5rem 5rem;
+    }
+
+    section {
+      padding-top: 4.5rem;
+    }
+
+    .section-label {
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    h2 {
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding-top: 4.2rem;
+      display: grid;
+      gap: 1.75rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      width: fit-content;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .status-pill .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.35rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.1rem, 2.3vw, 1.35rem);
+      color: var(--text-muted);
+      font-weight: 500;
+      max-width: 780px;
+    }
+
+    .hero-summary {
+      max-width: 760px;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 0.25rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 1.25rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent-strong);
+      border-color: var(--accent-strong);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0b1120;
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Metrics Strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .metric-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow);
+    }
+
+    .metric-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Tags */
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: auto;
+      padding-top: 0.35rem;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.25rem 0.62rem;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+    }
+
+    /* Timeline */
+    .timeline {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .role-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .role-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .role-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .role-company {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+
+    .role-date {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .role-card ul {
+      padding-left: 1.2rem;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      display: grid;
+      gap: 0.45rem;
+      margin-bottom: 0.85rem;
+    }
+
+    /* Contact */
+    .contact-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 0.75rem;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+      section {
+        padding-top: 3.25rem;
+      }
+    }
+
+    @media print {
+      header, .cta-row, .icon-btn, #contact .cta-row {
+        display: none !important;
+      }
+      body, .card, .role-card, .metric-card, .contact-box {
+        background: #ffffff !important;
+        color: #000000 !important;
+        box-shadow: none !important;
+        border-color: #cbd5e1 !important;
+      }
+      section {
+        padding-top: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Hamid Narikkoden</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#highlights">Architecture</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#credentials">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme">Light Mode</button>
+        <button class="icon-btn" type="button" onclick="window.print()">Print / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="status-pill">
+        <span class="pulse" aria-hidden="true"></span>
+        <span>Lead Software Engineer &bull; Leicester, UK</span>
+      </div>
+      <h1 id="hero-heading">Hamid Narikkoden</h1>
+      <p class="hero-subtitle">
+        Lead Software Engineer specializing in .NET/C#, Microsoft Azure Cloud Architecture, and Event-Driven Enterprise Integrations.
+      </p>
+      <p class="hero-summary">
+        14+ years of experience designing and delivering scalable full-stack web applications, secure REST APIs, and distributed cloud solutions. Currently leading a cross-functional team of 8 engineers, QA testers, and analysts at NEXT Retail Ltd while owning HLD/LLD architectural reviews and CI/CD delivery.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:hamidnarikkoden@gmail.com">Email Me</a>
+        <a class="btn btn-secondary" href="https://github.com/hamidnarikkoden" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-secondary" href="https://in.linkedin.com/in/hamidnarikkoden" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-value">14+ Years</div>
+          <div class="metric-label">Enterprise .NET &amp; Cloud Engineering</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Team of 8</div>
+          <div class="metric-label">Developers, QA &amp; BA Leadership</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">100+ Repos</div>
+          <div class="metric-label">Azure DevOps to GitHub Migration</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Azure Certified</div>
+          <div class="metric-label">Microsoft Azure Developer Associate</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Engineering Highlights -->
+    <section id="highlights" aria-labelledby="highlights-heading">
+      <div class="section-label">Key Impact</div>
+      <h2 id="highlights-heading">Architecture &amp; Delivery Highlights</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Event-Driven Azure Integration Platform</h3>
+          <p>
+            Architected asynchronous, event-driven integrations connecting core enterprise systems, SQL databases, and external partners over REST and SFTP with high reliability and observability.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Azure Data Factory</span>
+            <span class="tag">Event Grid</span>
+            <span class="tag">Service Bus</span>
+            <span class="tag">Logic Apps</span>
+            <span class="tag">Azure Functions</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Enterprise GitHub &amp; CI/CD Transformation</h3>
+          <p>
+            Led the migration of 100+ repositories and engineering tools from Azure DevOps to GitHub, resolving cross-team build bottlenecks and standardizing automated release governance.
+          </p>
+          <div class="tag-list">
+            <span class="tag">GitHub</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">Git Workflows</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Secure .NET PaaS APIs &amp; Shared Services</h3>
+          <p>
+            Owned HLD reviews and LLD designs for reusable shared services and secure .NET Core REST APIs on Azure App Services, enforcing code quality, security, and production SLAs.
+          </p>
+          <div class="tag-list">
+            <span class="tag">C# / .NET Core</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Azure App Services</span>
+            <span class="tag">Azure SQL</span>
+            <span class="tag">HLD / LLD</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Core Skills -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="section-label">Technical Stack</div>
+      <h2 id="skills-heading">Core Skills &amp; Capabilities</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Microsoft Azure &amp; Cloud Integration</h3>
+          <p>Serverless, PaaS, data orchestration, and asynchronous enterprise messaging.</p>
+          <div class="tag-list">
+            <span class="tag">Azure Data Factory (ADF)</span>
+            <span class="tag">Logic Apps</span>
+            <span class="tag">Event Grid</span>
+            <span class="tag">Service Bus</span>
+            <span class="tag">Azure Functions</span>
+            <span class="tag">App Services</span>
+            <span class="tag">Azure SQL</span>
+            <span class="tag">RabbitMQ</span>
+            <span class="tag">SSIS / SSRS</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Back-End &amp; API Engineering</h3>
+          <p>High-throughput services, relational data modeling, and secure API design.</p>
+          <div class="tag-list">
+            <span class="tag">C#</span>
+            <span class="tag">.NET / .NET Core</span>
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">Secure REST APIs</span>
+            <span class="tag">Entity Framework</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Relational Databases</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Architecture, DevOps &amp; Delivery</h3>
+          <p>Technical leadership, automated pipelines, and production reliability.</p>
+          <div class="tag-list">
+            <span class="tag">HLD / LLD Design</span>
+            <span class="tag">Event-Driven Architecture</span>
+            <span class="tag">CI/CD Pipelines</span>
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">Agile / Scrum</span>
+            <span class="tag">Code Reviews</span>
+            <span class="tag">Production Support</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Front-End Technologies</h3>
+          <p>Responsive web interfaces and modern component frameworks.</p>
+          <div class="tag-list">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Knockout.js</span>
+            <span class="tag">jQuery</span>
+            <span class="tag">Bootstrap</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="section-label">Career Progression</div>
+      <h2 id="experience-heading">Professional Experience</h2>
+      <div class="timeline">
+        <article class="role-card">
+          <div class="role-header">
+            <div>
+              <div class="role-title">Lead Software Engineer</div>
+              <div class="role-company">NEXT Retail Ltd &bull; Leicester, UK</div>
+            </div>
+            <span class="role-date">06/2026 &ndash; Present</span>
+          </div>
+          <ul>
+            <li>Lead a cross-functional team of 5 developers, 2 QA testers, and a business analyst delivering scalable cloud applications on Microsoft Azure.</li>
+            <li>Own High-Level Design (HLD) reviews, author Low-Level Designs (LLDs), and establish secure, maintainable architectures using reusable components and shared services.</li>
+            <li>Architect event-driven integrations across enterprise applications, databases, third-party providers, and external APIs (REST, SFTP).</li>
+            <li>Partner with business stakeholders and third parties to drive technical decisions, CI/CD governance, security, monitoring, and release quality.</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">C#</span>
+            <span class="tag">.NET Core</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">ADF</span>
+            <span class="tag">Logic Apps</span>
+            <span class="tag">Event Grid</span>
+            <span class="tag">Service Bus</span>
+            <span class="tag">Azure Functions</span>
+            <span class="tag">Azure SQL</span>
+            <span class="tag">CI/CD</span>
+          </div>
+        </article>
+
+        <article class="role-card">
+          <div class="role-header">
+            <div>
+              <div class="role-title">Senior Software Engineer</div>
+              <div class="role-company">NEXT Retail Ltd &bull; Leicester, UK</div>
+            </div>
+            <span class="role-date">11/2021 &ndash; 06/2026</span>
+          </div>
+          <ul>
+            <li>Led the migration of 100+ repositories and tools from Azure DevOps to GitHub, resolving build and CI/CD pipeline issues across engineering teams.</li>
+            <li>Designed and developed .NET/C# applications and secure REST APIs on Azure PaaS (Logic Apps, App Services).</li>
+            <li>Authored technical design documents, led code reviews, and delivered production features with end-to-end post-release support.</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">C#</span>
+            <span class="tag">.NET Core</span>
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">Logic Apps</span>
+            <span class="tag">App Services</span>
+            <span class="tag">SQL</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Azure DevOps</span>
+          </div>
+        </article>
+
+        <article class="role-card">
+          <div class="role-header">
+            <div>
+              <div class="role-title">Lead Software Developer</div>
+              <div class="role-company">PIT Solutions &bull; Trivandrum, India</div>
+            </div>
+            <span class="role-date">06/2020 &ndash; 09/2021</span>
+          </div>
+          <ul>
+            <li>Oversaw multiple projects and Scrum teams, leading application design and establishing reusable architectural frameworks.</li>
+            <li>Mentored developers, conducted code reviews, and implemented automated CI/CD delivery pipelines.</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">C#</span>
+            <span class="tag">.NET</span>
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">SQL</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">CI/CD</span>
+          </div>
+        </article>
+
+        <article class="role-card">
+          <div class="role-header">
+            <div>
+              <div class="role-title">Technology Analyst</div>
+              <div class="role-company">Infosys &bull; Mangalore, India</div>
+            </div>
+            <span class="role-date">09/2014 &ndash; 03/2020</span>
+          </div>
+          <ul>
+            <li>Developed, tested, and maintained enterprise web applications; analyzed business requirements, produced technical designs, and provided production support.</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">C#</span>
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">Entity Framework</span>
+            <span class="tag">SQL / SSIS / SSRS</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">Knockout.js</span>
+            <span class="tag">RabbitMQ</span>
+          </div>
+        </article>
+
+        <article class="role-card">
+          <div class="role-header">
+            <div>
+              <div class="role-title">Software Engineer</div>
+              <div class="role-company">Suyati Technologies &bull; Cochin, India</div>
+            </div>
+            <span class="role-date">06/2012 &ndash; 09/2014</span>
+          </div>
+          <ul>
+            <li>Built full-stack .NET web applications backed by SQL Server, HTML5, CSS3, and JavaScript.</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">C#</span>
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">HTML5 / CSS3</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications & Education -->
+    <section id="credentials" aria-labelledby="credentials-heading">
+      <div class="section-label">Credentials</div>
+      <h2 id="credentials-heading">Certifications &amp; Education</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Microsoft Certifications</h3>
+          <p><strong>Microsoft Certified: Azure Developer Associate</strong></p>
+          <p><strong>Microsoft Certified Technology Specialist (MCTS) &ndash; Web</strong></p>
+        </div>
+        <div class="card">
+          <h3>Education</h3>
+          <p><strong>Bachelor of Engineering (B.E.)</strong> &mdash; Electronics and Communication Engineering</p>
+          <p>Anna University, Chennai (2011)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-label">Connect</div>
+      <h2 id="contact-heading">Get in Touch</h2>
+      <div class="contact-box">
+        <div>
+          <h3>Open to Engineering Leadership &amp; Architecture Discussions</h3>
+          <div class="contact-details">
+            <span><strong>Location:</strong> Leicester, UK</span>
+            <span><strong>Email:</strong> <a href="mailto:hamidnarikkoden@gmail.com">hamidnarikkoden@gmail.com</a></span>
+            <span><strong>Phone:</strong> +44 7448 140134</span>
+          </div>
+        </div>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="copyEmailBtn" type="button">Copy Email</button>
+          <a class="btn btn-secondary" href="https://github.com/hamidnarikkoden" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-secondary" href="https://in.linkedin.com/in/hamidnarikkoden" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Hamid Narikkoden &bull; Built with semantic HTML/CSS &amp; hosted on GitHub Pages</p>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const themeToggle = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("portfolio-theme");
+
+    if (savedTheme === "light" || savedTheme === "dark") {
+      root.setAttribute("data-theme", savedTheme);
+      themeToggle.textContent = savedTheme === "dark" ? "Light Mode" : "Dark Mode";
+    }
+
+    themeToggle.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+      themeToggle.textContent = next === "dark" ? "Light Mode" : "Dark Mode";
+    });
+
+    const copyBtn = document.getElementById("copyEmailBtn");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("hamidnarikkoden@gmail.com");
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => (copyBtn.textContent = "Copy Email"), 2000);
+      } catch {
+        window.location.href = "mailto:hamidnarikkoden@gmail.com";
+      }
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
